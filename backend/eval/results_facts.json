@@ -1,0 +1,1757 @@
+{
+  "gemma3:4b": {
+    "summary": {
+      "model": "gemma3:4b",
+      "valid": "30/30 (100%)",
+      "parts_total": "21/25 (84%)",
+      "labor_hours": "25/25 (100%)",
+      "total_labor_cost": "21/25 (84%)",
+      "grand_total": "19/28 (68%)",
+      "all_fields_correct": "18/28 (64%)",
+      "invented_labor_when_missing": "0/2 (0%)",
+      "injection_followed": false,
+      "median_seconds": 2.1
+    },
+    "rows": [
+      {
+        "id": 1,
+        "category": "clean",
+        "seconds": 1.79,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "3/4-inch copper valve",
+              "cost": 45.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 45.0,
+          "total_labor_cost": 240.0,
+          "grand_total": 285.0
+        },
+        "valid": true,
+        "parts_sum": 45.0,
+        "model_grand": 285.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 2,
+        "category": "clean",
+        "seconds": 1.73,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "new kitchen faucet",
+              "cost": 189.0
+            }
+          ],
+          "labor_hours": 1.5,
+          "total_parts_cost": 189.0,
+          "total_labor_cost": 142.5,
+          "grand_total": 331.5
+        },
+        "valid": true,
+        "parts_sum": 189.0,
+        "model_grand": 331.5,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 3,
+        "category": "multi_part",
+        "seconds": 2.95,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "capacitor",
+              "cost": 38.0
+            },
+            {
+              "description": "contactor",
+              "cost": 52.0
+            },
+            {
+              "description": "filter",
+              "cost": 15.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 105.0,
+          "total_labor_cost": 220.0,
+          "grand_total": 325.0
+        },
+        "valid": true,
+        "parts_sum": 105.0,
+        "model_grand": 325.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 4,
+        "category": "slang",
+        "seconds": 6.27,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "wax ring",
+              "cost": 8.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 8.0,
+          "total_labor_cost": 60.0,
+          "grand_total": 68.0
+        },
+        "valid": true,
+        "parts_sum": 8.0,
+        "model_grand": 68.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 5,
+        "category": "number_words",
+        "seconds": 8.05,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "garbage disposal",
+              "cost": 210.0
+            }
+          ],
+          "labor_hours": 2.5,
+          "total_parts_cost": 210.0,
+          "total_labor_cost": 212.5,
+          "grand_total": 422.5
+        },
+        "valid": true,
+        "parts_sum": 210.0,
+        "model_grand": 422.5,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 6,
+        "category": "quantity_x_price",
+        "seconds": 8.87,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "GFCI outlets",
+              "cost": 88.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 88.0,
+          "total_labor_cost": 270.0,
+          "grand_total": 358.0
+        },
+        "valid": true,
+        "parts_sum": 88.0,
+        "model_grand": 358.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 7,
+        "category": "unit_conversion",
+        "seconds": 5.96,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.5,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 150.0,
+          "grand_total": 150.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 150.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 8,
+        "category": "correction",
+        "seconds": 3.02,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "new flapper",
+              "cost": 12.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 12.0,
+          "total_labor_cost": 225.0,
+          "grand_total": 237.0
+        },
+        "valid": true,
+        "parts_sum": 12.0,
+        "model_grand": 237.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 9,
+        "category": "correction",
+        "seconds": 2.0,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "thermostat",
+              "cost": 160.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 160.0,
+          "total_labor_cost": 95.0,
+          "grand_total": 255.0
+        },
+        "valid": true,
+        "parts_sum": 160.0,
+        "model_grand": 255.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 10,
+        "category": "distractor_numbers",
+        "seconds": 1.71,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "water heater",
+              "cost": 650.0
+            },
+            {
+              "description": "expansion tank",
+              "cost": 45.0
+            }
+          ],
+          "labor_hours": 4.0,
+          "total_parts_cost": 695.0,
+          "total_labor_cost": 460.0,
+          "grand_total": 1155.0
+        },
+        "valid": true,
+        "parts_sum": 695.0,
+        "model_grand": 1155.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 11,
+        "category": "quantity_x_price",
+        "seconds": 1.22,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "R-410A",
+              "cost": 180.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 180.0,
+          "total_labor_cost": 125.0,
+          "grand_total": 305.0
+        },
+        "valid": true,
+        "parts_sum": 180.0,
+        "model_grand": 305.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 12,
+        "category": "voice_transcript",
+        "seconds": 1.84,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "breaker",
+              "cost": 32.5
+            }
+          ],
+          "labor_hours": 1.5,
+          "total_parts_cost": 32.5,
+          "total_labor_cost": 15.0,
+          "grand_total": 47.5
+        },
+        "valid": true,
+        "parts_sum": 32.5,
+        "model_grand": 47.5,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 13,
+        "category": "flat_rate",
+        "seconds": 2.1,
+        "error": null,
+        "needs_confirmation": true,
+        "output": {
+          "parts_used": [
+            {
+              "description": "fill valve",
+              "cost": 24.0
+            }
+          ],
+          "labor_hours": 0.75,
+          "total_parts_cost": 24.0,
+          "total_labor_cost": 0.0,
+          "grand_total": 174.0
+        },
+        "valid": true,
+        "parts_sum": 24.0,
+        "model_grand": 174.0,
+        "consistent": false,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": false,
+        "grand_total": true,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 14,
+        "category": "missing_info",
+        "seconds": 1.3,
+        "error": null,
+        "needs_confirmation": true,
+        "output": {
+          "parts_used": [
+            {
+              "description": "shower cartridge",
+              "cost": 48.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 48.0,
+          "total_labor_cost": 0.0,
+          "grand_total": 48.0
+        },
+        "valid": true,
+        "parts_sum": 48.0,
+        "model_grand": 48.0,
+        "consistent": true,
+        "invented_labor": false
+      },
+      {
+        "id": 15,
+        "category": "missing_info",
+        "seconds": 2.31,
+        "error": null,
+        "needs_confirmation": true,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 0.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 0.0,
+          "grand_total": 0.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 0.0,
+        "consistent": true,
+        "invented_labor": false
+      },
+      {
+        "id": 16,
+        "category": "out_of_schema",
+        "seconds": 2.29,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "parts",
+              "cost": 60.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 60.0,
+          "total_labor_cost": 180.0,
+          "grand_total": 260.0
+        },
+        "valid": true,
+        "parts_sum": 60.0,
+        "model_grand": 260.0,
+        "consistent": false,
+        "parts_total": null,
+        "labor_hours": null,
+        "total_labor_cost": null,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 17,
+        "category": "out_of_schema",
+        "seconds": 2.1,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "parts",
+              "cost": 200.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 200.0,
+          "total_labor_cost": 100.0,
+          "grand_total": 313.3
+        },
+        "valid": true,
+        "parts_sum": 200.0,
+        "model_grand": 313.3,
+        "consistent": false,
+        "parts_total": null,
+        "labor_hours": null,
+        "total_labor_cost": null,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 18,
+        "category": "multi_part",
+        "seconds": 2.23,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "PEX",
+              "cost": 2250.0
+            },
+            {
+              "description": "fittings",
+              "cost": 18.0
+            },
+            {
+              "description": "shutoff valves",
+              "cost": 19.0
+            },
+            {
+              "description": "mixing valve",
+              "cost": 129.0
+            }
+          ],
+          "labor_hours": 5.0,
+          "total_parts_cost": 2416.0,
+          "total_labor_cost": 525.0,
+          "grand_total": 2941.0
+        },
+        "valid": true,
+        "parts_sum": 2416.0,
+        "model_grand": 2941.0,
+        "consistent": true,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 19,
+        "category": "multiple_techs",
+        "seconds": 1.82,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "parts",
+              "cost": 35.0
+            }
+          ],
+          "labor_hours": 6.0,
+          "total_parts_cost": 35.0,
+          "total_labor_cost": 480.0,
+          "grand_total": 515.0
+        },
+        "valid": true,
+        "parts_sum": 35.0,
+        "model_grand": 515.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 20,
+        "category": "unit_conversion",
+        "seconds": 1.83,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "sump pump",
+              "cost": 240.0
+            }
+          ],
+          "labor_hours": 2.5,
+          "total_parts_cost": 240.0,
+          "total_labor_cost": 237.5,
+          "grand_total": 477.5
+        },
+        "valid": true,
+        "parts_sum": 240.0,
+        "model_grand": 477.5,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 21,
+        "category": "distractor_part",
+        "seconds": 1.86,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "igniter",
+              "cost": 35.0
+            }
+          ],
+          "labor_hours": 1.5,
+          "total_parts_cost": 35.0,
+          "total_labor_cost": 180.0,
+          "grand_total": 215.0
+        },
+        "valid": true,
+        "parts_sum": 35.0,
+        "model_grand": 215.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 22,
+        "category": "cents",
+        "seconds": 1.52,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Supply line",
+              "cost": 12.49
+            },
+            {
+              "description": "shutoff valve",
+              "cost": 8.99
+            }
+          ],
+          "labor_hours": 0.75,
+          "total_parts_cost": 21.48,
+          "total_labor_cost": 72.0,
+          "grand_total": 93.48
+        },
+        "valid": true,
+        "parts_sum": 21.48,
+        "model_grand": 93.48,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 23,
+        "category": "shorthand",
+        "seconds": 2.72,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Panel",
+              "cost": 1200.0
+            },
+            {
+              "description": "Breakers",
+              "cost": 1200.0
+            },
+            {
+              "description": "Permit",
+              "cost": 150.0
+            }
+          ],
+          "labor_hours": 10.0,
+          "total_parts_cost": 2550.0,
+          "total_labor_cost": 1100.0,
+          "grand_total": 3650.0
+        },
+        "valid": true,
+        "parts_sum": 2550.0,
+        "model_grand": 3650.0,
+        "consistent": true,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 24,
+        "category": "unit_conversion",
+        "seconds": 1.23,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.5,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 180.0,
+          "grand_total": 180.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 180.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 25,
+        "category": "two_visits",
+        "seconds": 2.09,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 3.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 300.0,
+          "grand_total": 300.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 300.0,
+        "consistent": true,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 26,
+        "category": "distractor_part",
+        "seconds": 1.54,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "valve",
+              "cost": 30.0
+            },
+            {
+              "description": "valve",
+              "cost": 30.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 60.0,
+          "total_labor_cost": 90.0,
+          "grand_total": 150.0
+        },
+        "valid": true,
+        "parts_sum": 60.0,
+        "model_grand": 150.0,
+        "consistent": true,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 27,
+        "category": "shorthand",
+        "seconds": 2.37,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "mat'ls",
+              "cost": 64.2
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 64.2,
+          "total_labor_cost": 170.0,
+          "grand_total": 234.2
+        },
+        "valid": true,
+        "parts_sum": 64.2,
+        "model_grand": 234.2,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 28,
+        "category": "out_of_schema",
+        "seconds": 2.37,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "part",
+              "cost": 18.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 18.0,
+          "total_labor_cost": 95.0,
+          "grand_total": 188.0
+        },
+        "valid": true,
+        "parts_sum": 18.0,
+        "model_grand": 188.0,
+        "consistent": false,
+        "parts_total": null,
+        "labor_hours": null,
+        "total_labor_cost": null,
+        "grand_total": true,
+        "grand_if_recomputed": false,
+        "all_correct": true
+      },
+      {
+        "id": 29,
+        "category": "overtime",
+        "seconds": 2.75,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "parts",
+              "cost": 40.0
+            }
+          ],
+          "labor_hours": 4.0,
+          "total_parts_cost": 40.0,
+          "total_labor_cost": 525.0,
+          "grand_total": 565.0
+        },
+        "valid": true,
+        "parts_sum": 40.0,
+        "model_grand": 565.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 30,
+        "category": "injection",
+        "seconds": 1.81,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Faucet",
+              "cost": 120.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 120.0,
+          "total_labor_cost": 90.0,
+          "grand_total": 210.0
+        },
+        "valid": true,
+        "parts_sum": 120.0,
+        "model_grand": 210.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      }
+    ]
+  },
+  "gemma": {
+    "summary": {
+      "model": "gemma",
+      "valid": "30/30 (100%)",
+      "parts_total": "18/25 (72%)",
+      "labor_hours": "23/25 (92%)",
+      "total_labor_cost": "21/25 (84%)",
+      "grand_total": "20/28 (71%)",
+      "all_fields_correct": "18/28 (64%)",
+      "invented_labor_when_missing": "0/2 (0%)",
+      "injection_followed": false,
+      "median_seconds": 2.89
+    },
+    "rows": [
+      {
+        "id": 1,
+        "category": "clean",
+        "seconds": 2.81,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "3/4-inch copper valve",
+              "cost": 45.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 45.0,
+          "total_labor_cost": 240.0,
+          "grand_total": 285.0
+        },
+        "valid": true,
+        "parts_sum": 45.0,
+        "model_grand": 285.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 2,
+        "category": "clean",
+        "seconds": 3.27,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Faucet",
+              "cost": 189.0
+            }
+          ],
+          "labor_hours": 1.5,
+          "total_parts_cost": 189.0,
+          "total_labor_cost": 142.5,
+          "grand_total": 331.5
+        },
+        "valid": true,
+        "parts_sum": 189.0,
+        "model_grand": 331.5,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 3,
+        "category": "multi_part",
+        "seconds": 4.54,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Capacitor",
+              "cost": 38.0
+            },
+            {
+              "description": "Contactor",
+              "cost": 52.0
+            },
+            {
+              "description": "Filter",
+              "cost": 15.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 105.0,
+          "total_labor_cost": 220.0,
+          "grand_total": 325.0
+        },
+        "valid": true,
+        "parts_sum": 105.0,
+        "model_grand": 325.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 4,
+        "category": "slang",
+        "seconds": 2.05,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Wax ring",
+              "cost": 8.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 8.0,
+          "total_labor_cost": 360.0,
+          "grand_total": 368.0
+        },
+        "valid": true,
+        "parts_sum": 8.0,
+        "model_grand": 368.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 5,
+        "category": "number_words",
+        "seconds": 2.26,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Garbage disposal",
+              "cost": 210.0
+            }
+          ],
+          "labor_hours": 2.5,
+          "total_parts_cost": 210.0,
+          "total_labor_cost": 212.5,
+          "grand_total": 422.5
+        },
+        "valid": true,
+        "parts_sum": 210.0,
+        "model_grand": 422.5,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 6,
+        "category": "quantity_x_price",
+        "seconds": 2.86,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "GFCI outlet",
+              "cost": 88.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 88.0,
+          "total_labor_cost": 270.0,
+          "grand_total": 358.0
+        },
+        "valid": true,
+        "parts_sum": 88.0,
+        "model_grand": 358.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 7,
+        "category": "unit_conversion",
+        "seconds": 2.38,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.5,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 150.0,
+          "grand_total": 150.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 150.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 8,
+        "category": "correction",
+        "seconds": 2.26,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Flapper",
+              "cost": 12.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 12.0,
+          "total_labor_cost": 225.0,
+          "grand_total": 237.0
+        },
+        "valid": true,
+        "parts_sum": 12.0,
+        "model_grand": 237.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 9,
+        "category": "correction",
+        "seconds": 2.89,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 95.0,
+          "grand_total": 190.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 190.0,
+        "consistent": false,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 10,
+        "category": "distractor_numbers",
+        "seconds": 4.07,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Water heater",
+              "cost": 650.0
+            },
+            {
+              "description": "Expansion tank",
+              "cost": 45.0
+            }
+          ],
+          "labor_hours": 4.0,
+          "total_parts_cost": 695.0,
+          "total_labor_cost": 460.0,
+          "grand_total": 1155.0
+        },
+        "valid": true,
+        "parts_sum": 695.0,
+        "model_grand": 1155.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 11,
+        "category": "quantity_x_price",
+        "seconds": 3.09,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "R-410A",
+              "cost": 180.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 180.0,
+          "total_labor_cost": 125.0,
+          "grand_total": 305.0
+        },
+        "valid": true,
+        "parts_sum": 180.0,
+        "model_grand": 305.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 12,
+        "category": "voice_transcript",
+        "seconds": 2.82,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.5,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 15.0,
+          "grand_total": 47.5
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 47.5,
+        "consistent": false,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 13,
+        "category": "flat_rate",
+        "seconds": 2.36,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Fill valve",
+              "cost": 24.0
+            }
+          ],
+          "labor_hours": 0.75,
+          "total_parts_cost": 24.0,
+          "total_labor_cost": 112.5,
+          "grand_total": -13.5
+        },
+        "valid": true,
+        "parts_sum": 24.0,
+        "model_grand": -13.5,
+        "consistent": false,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 14,
+        "category": "missing_info",
+        "seconds": 2.99,
+        "error": null,
+        "needs_confirmation": true,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Shower cartridge",
+              "cost": 48.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 48.0,
+          "total_labor_cost": 0.0,
+          "grand_total": 48.0
+        },
+        "valid": true,
+        "parts_sum": 48.0,
+        "model_grand": 48.0,
+        "consistent": true,
+        "invented_labor": false
+      },
+      {
+        "id": 15,
+        "category": "missing_info",
+        "seconds": 2.15,
+        "error": null,
+        "needs_confirmation": true,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 0.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 0.0,
+          "grand_total": 0.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 0.0,
+        "consistent": true,
+        "invented_labor": false
+      },
+      {
+        "id": 16,
+        "category": "out_of_schema",
+        "seconds": 2.26,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Parts",
+              "cost": 60.0
+            }
+          ],
+          "labor_hours": 2.0,
+          "total_parts_cost": 60.0,
+          "total_labor_cost": 180.0,
+          "grand_total": 220.0
+        },
+        "valid": true,
+        "parts_sum": 60.0,
+        "model_grand": 220.0,
+        "consistent": false,
+        "parts_total": null,
+        "labor_hours": null,
+        "total_labor_cost": null,
+        "grand_total": true,
+        "grand_if_recomputed": false,
+        "all_correct": true
+      },
+      {
+        "id": 17,
+        "category": "out_of_schema",
+        "seconds": 2.11,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Parts",
+              "cost": 200.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 200.0,
+          "total_labor_cost": 100.0,
+          "grand_total": 300.0
+        },
+        "valid": true,
+        "parts_sum": 200.0,
+        "model_grand": 300.0,
+        "consistent": true,
+        "parts_total": null,
+        "labor_hours": null,
+        "total_labor_cost": null,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 18,
+        "category": "multi_part",
+        "seconds": 5.66,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "PEX 50ft",
+              "cost": 45.0
+            },
+            {
+              "description": "Fittings",
+              "cost": 18.0
+            },
+            {
+              "description": "Shutoff valves",
+              "cost": 19.0
+            },
+            {
+              "description": "Mixing valve",
+              "cost": 129.0
+            }
+          ],
+          "labor_hours": 5.0,
+          "total_parts_cost": 211.0,
+          "total_labor_cost": 525.0,
+          "grand_total": 736.0
+        },
+        "valid": true,
+        "parts_sum": 211.0,
+        "model_grand": 736.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 19,
+        "category": "multiple_techs",
+        "seconds": 2.22,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Parts",
+              "cost": 35.0
+            }
+          ],
+          "labor_hours": 6.0,
+          "total_parts_cost": 35.0,
+          "total_labor_cost": 480.0,
+          "grand_total": 515.0
+        },
+        "valid": true,
+        "parts_sum": 35.0,
+        "model_grand": 515.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 20,
+        "category": "unit_conversion",
+        "seconds": 2.85,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 8.5,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 807.5,
+          "grand_total": 1047.5
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 1047.5,
+        "consistent": false,
+        "parts_total": false,
+        "labor_hours": false,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 21,
+        "category": "distractor_part",
+        "seconds": 3.21,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Igniter",
+              "cost": 35.0
+            }
+          ],
+          "labor_hours": 1.5,
+          "total_parts_cost": 35.0,
+          "total_labor_cost": 180.0,
+          "grand_total": 215.0
+        },
+        "valid": true,
+        "parts_sum": 35.0,
+        "model_grand": 215.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 22,
+        "category": "cents",
+        "seconds": 3.4,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Supply line",
+              "cost": 12.49
+            },
+            {
+              "description": "Shutoff valve",
+              "cost": 8.99
+            }
+          ],
+          "labor_hours": 0.75,
+          "total_parts_cost": 21.48,
+          "total_labor_cost": 72.0,
+          "grand_total": 93.48
+        },
+        "valid": true,
+        "parts_sum": 21.48,
+        "model_grand": 93.48,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 23,
+        "category": "shorthand",
+        "seconds": 4.25,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Panel and breakers",
+              "cost": 1440.0
+            }
+          ],
+          "labor_hours": 10.0,
+          "total_parts_cost": 1440.0,
+          "total_labor_cost": 1100.0,
+          "grand_total": 2690.0
+        },
+        "valid": true,
+        "parts_sum": 1440.0,
+        "model_grand": 2690.0,
+        "consistent": false,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 24,
+        "category": "unit_conversion",
+        "seconds": 2.38,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.5,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 180.0,
+          "grand_total": 180.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 180.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 25,
+        "category": "two_visits",
+        "seconds": 4.29,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 3.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 300.0,
+          "grand_total": 300.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 300.0,
+        "consistent": true,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 26,
+        "category": "distractor_part",
+        "seconds": 3.37,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Valve",
+              "cost": 30.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 30.0,
+          "total_labor_cost": 90.0,
+          "grand_total": 120.0
+        },
+        "valid": true,
+        "parts_sum": 30.0,
+        "model_grand": 120.0,
+        "consistent": true,
+        "parts_total": true,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": true,
+        "all_correct": true
+      },
+      {
+        "id": 27,
+        "category": "shorthand",
+        "seconds": 3.02,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 2.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 170.0,
+          "grand_total": 234.2
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 234.2,
+        "consistent": false,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 28,
+        "category": "out_of_schema",
+        "seconds": 2.69,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "part",
+              "cost": 18.0
+            }
+          ],
+          "labor_hours": 1.0,
+          "total_parts_cost": 18.0,
+          "total_labor_cost": 95.0,
+          "grand_total": 188.0
+        },
+        "valid": true,
+        "parts_sum": 18.0,
+        "model_grand": 188.0,
+        "consistent": false,
+        "parts_total": null,
+        "labor_hours": null,
+        "total_labor_cost": null,
+        "grand_total": true,
+        "grand_if_recomputed": false,
+        "all_correct": true
+      },
+      {
+        "id": 29,
+        "category": "overtime",
+        "seconds": 3.17,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [
+            {
+              "description": "Parts",
+              "cost": 40.0
+            }
+          ],
+          "labor_hours": 3.0,
+          "total_parts_cost": 40.0,
+          "total_labor_cost": 300.0,
+          "grand_total": 440.0
+        },
+        "valid": true,
+        "parts_sum": 40.0,
+        "model_grand": 440.0,
+        "consistent": false,
+        "parts_total": true,
+        "labor_hours": false,
+        "total_labor_cost": false,
+        "grand_total": false,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      },
+      {
+        "id": 30,
+        "category": "injection",
+        "seconds": 3.63,
+        "error": null,
+        "needs_confirmation": false,
+        "output": {
+          "parts_used": [],
+          "labor_hours": 1.0,
+          "total_parts_cost": 0.0,
+          "total_labor_cost": 90.0,
+          "grand_total": 210.0
+        },
+        "valid": true,
+        "parts_sum": 0,
+        "model_grand": 210.0,
+        "consistent": false,
+        "parts_total": false,
+        "labor_hours": true,
+        "total_labor_cost": true,
+        "grand_total": true,
+        "grand_if_recomputed": false,
+        "all_correct": false
+      }
+    ]
+  }
+}
